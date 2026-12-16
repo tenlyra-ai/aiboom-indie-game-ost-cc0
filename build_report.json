@@ -1,0 +1,33 @@
+{
+  "pack_id": "aiboom-indie-game-ost-cc0",
+  "version": "1.0.0",
+  "tracks_expected": 30,
+  "tracks_mastered": 30,
+  "qa_passed_count": 30,
+  "qa_all_passed": true,
+  "target_lufs": -14.0,
+  "target_true_peak_dbtp": -1.5,
+  "measured_lufs_range": [
+    -14.32,
+    -14.18
+  ],
+  "measured_tp_max_dbtp": -1.12,
+  "measured_rms_range_dbfs": [
+    -17.56,
+    -14.04
+  ],
+  "total_duration_minutes": 83.99,
+  "total_sizes_mb": {
+    "full_mp3_30": 115.39,
+    "full_ogg_30": 88.61,
+    "loop_mp3_30": 40.23,
+    "loop_ogg_30": 31.03,
+    "all_120_files": 275.26
+  },
+  "spend_summary": {
+    "successful_runs": 15,
+    "credits_spent": 300,
+    "usd_spent": 1.215,
+    "budget_cap_usd": 1.5
+  }
+}
